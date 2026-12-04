@@ -23,3 +23,5 @@ main{overflow-wrap:break-word}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
 
 .article-image{width:100%;max-height:390px;object-fit:cover;border-radius:8px}.prose li{margin-bottom:.55rem}.prose a:not(.button){overflow-wrap:anywhere}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}.card .button{margin-top:18px}
+
+.faq details{background:#fffdf8;border:1px solid var(--line);border-radius:6px;padding:18px 22px;margin-bottom:12px}.faq summary{font-weight:650;cursor:pointer}.faq details p{margin:12px 0 0}.card{min-width:0}.prose a{overflow-wrap:anywhere}@media(max-width:680px){.faq{text-align:left}.faq details{padding:16px}}
