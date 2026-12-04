@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pureroot.ch/sitemap.xml
