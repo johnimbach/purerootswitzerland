@@ -28,3 +28,16 @@ main{overflow-wrap:break-word}
 
 /* Accessible responsive transport comparison */
 .climate-table{overflow-x:auto;margin:1.5rem 0;max-width:100%;border:1px solid var(--line);border-radius:6px;background:#fffdf8}.climate-table table{border-collapse:collapse;width:100%;min-width:690px;font-size:.88rem;line-height:1.45}.climate-table caption{text-align:left;padding:12px;color:var(--muted)}.climate-table th,.climate-table td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}.climate-table th:first-child{text-align:left}.climate-table thead th{background:var(--forest);color:white}.climate-table tbody th{font-weight:650}.climate-table:focus-visible{outline:3px solid #af8b3c;outline-offset:3px}#klimamodell{scroll-margin-top:110px}.prose .grid{margin:1.5rem 0}.prose .grid .card{padding:18px}
+
+
+/* The language bar stays visible with the mobile menu closed. */
+.language-bar{border-top:1px solid rgba(216,189,121,.25)}
+.language-bar>.wrap{display:flex;justify-content:flex-end;gap:.6rem;flex-wrap:wrap;align-items:center;padding-block:.16rem}
+.language-bar a{color:#fff;border-radius:.25rem;padding:.22rem .54rem;text-decoration:none;font-size:.86rem;white-space:nowrap;line-height:1.55}
+.language-bar a:hover,.language-bar a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underline-offset:.2em}
+.supplier-entry{margin:1rem 0 0}.supplier-entry a{text-underline-offset:.18em}
+#contact{scroll-margin-top:130px}
+html[lang=ja] body{font-family:system-ui,"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+html[lang=ja] h1,html[lang=ja] h2{font-family:system-ui,"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;letter-spacing:normal}
+html[lang=ja] h1{font-size:clamp(2.15rem,4.6vw,4.5rem)}
+@media(max-width:680px){.language-bar>.wrap{justify-content:center}}
