@@ -4,7 +4,7 @@
 nav a{white-space:nowrap}
 main{overflow-wrap:break-word}
 .button,.secondary{max-width:100%;white-space:normal}
-@media(max-width:1180px){
+@media(max-width:1260px){
  .header{flex-wrap:wrap;padding:17px 0;gap:12px}
  .menu{display:block}
  nav{width:100%;flex-direction:column;align-items:stretch;gap:0}
@@ -44,15 +44,13 @@ html[lang=ja] h1{font-size:clamp(2.15rem,4.6vw,4.5rem)}
 
 @media(max-width:380px){.language-bar>.wrap{column-gap:.25rem}.language-bar a{padding-inline:.35rem}}
 
-/* PURE ROOT home-page project badge */
-.hero-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(205px,24vw,310px);align-items:center;gap:clamp(26px,4vw,58px)}
-.hero-copy{min-width:0}
-.hero-brand{margin:0;text-align:center;width:100%;justify-self:center}
-.hero-brand-disc{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#fffdf9;border:1px solid rgba(216,189,121,.8);box-shadow:0 12px 38px rgba(0,0,0,.28)}
-.hero-brand-disc img{width:100%;height:100%;display:block;object-fit:cover;transform:scale(1.14)}
-.hero-brand figcaption{margin:.7rem 0 0;color:#f4f1e7;font-size:.78rem;line-height:1.4}
-@media(max-width:790px){
- .hero-layout{grid-template-columns:minmax(0,1fr);gap:1.6rem;text-align:center}
- .hero-layout .lead{margin-inline:auto}
- .hero-brand{width:clamp(176px,36vw,220px)}
+/* Project mark immediately before the first primary navigation link. */
+#nav{gap:clamp(12px,1.15vw,18px)}
+.nav-project-logo{display:flex;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;min-width:90px;text-align:center;gap:3px;padding-block:5px}
+.nav-project-disc{display:block;width:62px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#fffdf9;border:1px solid rgba(216,189,121,.8)}
+.nav-project-disc img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.14)}
+.nav-project-note{color:#e4d7b6;font-size:.56rem;line-height:1.12}
+@media(max-width:1260px){
+ #nav{gap:0;max-height:calc(100dvh - 128px);overflow-y:auto;overscroll-behavior:contain}
+ .nav-project-logo{align-self:flex-start;align-items:flex-start;text-align:left;padding:3px 0 7px}
 }
