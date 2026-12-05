@@ -41,3 +41,5 @@ html[lang=ja] body{font-family:system-ui,"Noto Sans JP","Hiragino Kaku Gothic Pr
 html[lang=ja] h1,html[lang=ja] h2{font-family:system-ui,"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;letter-spacing:normal}
 html[lang=ja] h1{font-size:clamp(2.15rem,4.6vw,4.5rem)}
 @media(max-width:680px){.language-bar>.wrap{justify-content:center}}
+
+@media(max-width:380px){.language-bar>.wrap{column-gap:.25rem}.language-bar a{padding-inline:.35rem}}
