@@ -46,3 +46,26 @@ html[lang=ja] h1{font-size:clamp(2.15rem,4.6vw,4.5rem)}
 
 /* Funding: visible notices and two-stage roadmap */
 .funding-notice{background:#fffdf8;color:#25362a;border:2px solid #b59b60;border-radius:6px;padding:16px 20px;margin:18px 0;max-width:850px;text-align:left}.funding-notice p{margin:6px 0 0;color:#25362a;font-size:1rem}.funding-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}.funding-grid .card p{margin:0 0 1rem}.funding-grid h2{font-size:clamp(1.65rem,3vw,2.5rem)}.funding-table{max-width:620px;margin:1rem 0 1.5rem}.funding-table table{border-collapse:collapse;width:100%;font-size:1rem;background:#fffdf8}.funding-table th,.funding-table td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}.funding-table td{text-align:right;white-space:nowrap}.funding-table tfoot{font-weight:750;background:#e9eadf}@media(max-width:1360px){.header{flex-wrap:wrap;padding:17px 0;gap:12px}.menu{display:block}nav#nav{width:100%;flex-direction:column;align-items:stretch;gap:0}nav#nav a{padding:10px 0}nav#nav[hidden]{display:none}}@media(max-width:680px){.funding-grid{grid-template-columns:1fr}.funding-notice{padding:14px}.funding-table th,.funding-table td{padding:8px 5px}}
+
+/* Front-page vision and participation section */
+.vision-hero h1{max-width:18ch;text-wrap:balance}
+.vision-hero .lead{max-width:66ch}
+.vision-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end;padding-block:clamp(42px,6vw,88px);border-bottom:1px solid #dadfd3}
+.vision-editorial h2,.vision-editorial p:last-child{margin-bottom:0}
+.vision-editorial h2,.vision-join h2{max-width:26ch;text-wrap:balance}
+#phasen,#mitmachen{scroll-margin-top:10rem}
+.vision-roadmap-heading{margin-bottom:0}
+.vision-stages .card h3{margin-top:.25rem}
+.vision-join{background:#eef0e6;padding-block:clamp(42px,6vw,80px)}
+.vision-join .lead{max-width:68ch}
+.vision-join .card{display:flex;flex-direction:column;align-items:flex-start}
+.vision-join .card p{flex:1}
+.vision-join .card .vision-link,.vision-join .supplier-entry a{font-weight:700;text-underline-offset:.22em}
+.vision-join .funding-notice{max-width:72ch;margin:24px 0 0}
+.vision-join .supplier-entry{margin-top:20px}
+@media(max-width:680px){
+ .vision-hero h1,.vision-editorial h2,.vision-join h2{margin-inline:auto}
+ .vision-editorial{text-align:center;grid-template-columns:1fr}
+ .vision-join .lead,.vision-join .funding-notice{margin-inline:auto}
+ .vision-join .card{align-items:center}
+}
